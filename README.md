@@ -1,6 +1,5 @@
-# Music Store Sales Analysis (SQL)
-Questions: which countries and genres earn most, who are the top customers per country, and how does revenue build monthly?
-Data: Chinook sample database (fictional music store), https://github.com/lerocha/chinook-database (MIT licence).
-Techniques: joins, aggregation, CTEs, window functions.
-Run: `sqlite3 chinook.sqlite < queries.sql`
-Findings: the USA leads revenue (523.06) and Rock is the top genre (826.65).
+# Wholesale Customer Segmentation (K-means)
+Data: UCI Wholesale Customers dataset, 440 customers (CC BY 4.0).
+Method: log transform, standardisation, K-means for k=2 to 7, silhouette score, PCA plot.
+Run: `pip install pandas numpy matplotlib seaborn scikit-learn` then `python cluster.py`
+Result: k=2 scored best (silhouette 0.29, so the separation is modest). One segment buys more milk, grocery and detergents; the other buys more fresh and frozen goods.
